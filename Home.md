@@ -44,8 +44,19 @@ These files are as follows :
 You should be able to copy paste them from the git repository and have it with good defaults.
 
 You should also be able to use the CLI in order to setup the project correctly.
+You should also be able to use the CLI in order to setup the project correctly.
 
-To do so, just use 
+To do so, you can  
+
+```bash
+go install github.com/Cyber-cicco/jerminal/internal/cmd/jerminal@latest
+```
+and then use 
+
+```bash
+jerminal -gen github.com/myname/mypipeline
+```
+This will set up the go module and create all the config files that you need in order to start up the jerminal app.
 
 ## Your first program
 
